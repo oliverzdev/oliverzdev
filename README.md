@@ -1,27 +1,19 @@
-<a href="https://emilefilm.com">
-  <img alt="Oliver Zhang, founder of Émile. Shaders, transitions, short films." src="assets/banner.png">
-</a>
+# Hi, I'm Oliver Zhang
 
-I'm building **[Émile](https://emilefilm.com)**, the AI video editor for Mac: generate, cut, finish. I write its shaders and transitions by hand, and I make every video on my channel with it.
+I'm a full-stack engineer building **[EvolveCut](https://evolvecut.app)**, an AI video editor. I also make short films about how things work, from the gears in a car to the error correction that keeps a torn QR code readable.
 
 <p>
-  <a href="https://emilefilm.com"><img alt="emilefilm.com" src="https://img.shields.io/badge/emilefilm.com-ff3b1f?style=for-the-badge&logo=apple&logoColor=white"></a> <a href="https://oliverz.dev"><img alt="oliverz.dev" src="https://img.shields.io/badge/oliverz.dev-d7ff3a?style=for-the-badge&logo=googlechrome&logoColor=0b0b0c"></a>
+  <a href="https://evolvecut.app"><img alt="evolvecut.app" src="https://img.shields.io/badge/evolvecut.app-ff3b1f?style=for-the-badge&logo=apple&logoColor=white"></a> <a href="https://oliverz.dev"><img alt="oliverz.dev" src="https://img.shields.io/badge/oliverz.dev-d7ff3a?style=for-the-badge&logo=googlechrome&logoColor=0b0b0c"></a>
 </p>
 <p>
   <a href="https://www.youtube.com/@oliverzdev"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-0b0b0c?style=for-the-badge&logo=youtube&logoColor=FF0000"></a> <a href="https://x.com/oliverzdev"><img alt="X" src="https://img.shields.io/badge/X-0b0b0c?style=for-the-badge&logo=x&logoColor=white"></a> <a href="https://www.instagram.com/oliverz.dev/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-0b0b0c?style=for-the-badge&logo=instagram&logoColor=E4405F"></a> <a href="https://www.linkedin.com/in/oliverzdev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0b0b0c?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
 </p>
 
-## Émile
+## What I'm building
 
-<table>
-  <tr>
-    <td width="96" valign="top"><a href="https://emilefilm.com"><img src="assets/emile.png" width="72" alt="Émile icon"></a></td>
-    <td valign="top">
-      Say what you want, or bring your recording and script. The agent transcribes and cuts the talking head, generates and draws clips onto a real multi-track timeline, and adds Chinese or English voice-over and captions on your Mac. Then it keeps editing with you: in the chat, on the picture or by hand. 16:9 or 9:16. Works with Claude, Codex or Gemini.<br>
-      <sub>macOS · no account, your files stay on your Mac · in development · <a href="https://emilefilm.com">emilefilm.com</a></sub>
-    </td>
-  </tr>
-</table>
+**[EvolveCut](https://evolvecut.app)** lets you and an AI agent edit the same multitrack timeline. You can ask the agent to cut a recording and add captions, then fine-tune the timing by hand. I write shaders and transitions for the editor and use it to make my videos.
+
+**[code2film](https://github.com/EvolveCut/code2film)** is an open-source framework for animating 2D and 3D scenes in code. You can preview a scene, check individual frames and render the same sequence every time.
 
 ## Latest on oliverz.dev
 

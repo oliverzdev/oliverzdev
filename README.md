@@ -1,6 +1,12 @@
 # Hi, I'm Oliver Zhang
 
-I'm a full-stack engineer building **[EvolveCut](https://evolvecut.app)**, an AI video editor. I also make short films about how things work, from the gears in a car to the error correction that keeps a torn QR code readable.
+⚡ I help solo founders save time with AI.<br>
+📧 [oliverz.dev@gmail.com](mailto:oliverz.dev@gmail.com)<br>
+👇 [Join my free AI community](https://whop.com/ai-multiplier-lab/)
+
+I'm a full-stack developer with 9 years of experience. I build [EvolveCut](https://evolvecut.app) and share the tools I use to run a one-person business.
+
+**Try it yourself** · [Watch 16 editing effects](https://oliverz.dev/free/creator-effects) · [Get the free Skills for Claude and Codex](https://github.com/oliverzdev/resources/tree/main/creator-effects)
 
 <p>
   <a href="https://evolvecut.app"><img alt="evolvecut.app" src="https://img.shields.io/badge/evolvecut.app-ff3b1f?style=for-the-badge&logo=apple&logoColor=white"></a> <a href="https://oliverz.dev"><img alt="oliverz.dev" src="https://img.shields.io/badge/oliverz.dev-d7ff3a?style=for-the-badge&logo=googlechrome&logoColor=0b0b0c"></a>
